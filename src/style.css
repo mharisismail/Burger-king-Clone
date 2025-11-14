@@ -1,0 +1,20 @@
+html{
+    font-size: 62.5%;
+}
+@font-face {
+    font-family: cooper;
+    src: url(../Assets/fonts/COOPBL.TTF);
+}
+
+.cooper{
+    font-family: cooper;
+}
+ .bg{
+    background-color: #d62300;
+ }
+ .btn{
+    padding: 24px 4px ;
+ }
+ /* .img{ */
+
+ /* } */
